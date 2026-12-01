@@ -143,21 +143,35 @@ export default function Home() {
                 ENVOYER À L&apos;ASSISTANT BOBBEE
               </button>
             </form>
-            <p className="-mt-1.5 text-center text-sm font-semibold text-zinc-950">
+            <p className="relative -mt-1.5 text-center text-sm font-semibold text-zinc-950">
               <Link
                 href="/assistant"
                 className="underline decoration-[#ffd60a] decoration-[3px] underline-offset-4 hover:text-[#5b4300]"
               >
                 Comment paramétrer l&apos;assistant (dans Claude) ?
               </Link>
-            </p>
-            <p className="-mt-1.5 text-center text-sm italic leading-snug text-zinc-700">
-              Ta question s&apos;ouvre dans Claude, dans un nouvel onglet, et Bobbee te répond
-              là-bas. Si Claude affiche un avertissement, c&apos;est normal : continue.
-            </p>
-            <p className="-mt-1.5 text-center text-sm italic leading-snug text-zinc-700">
-              Pas encore d&apos;accès à Claude ? Ça peut prendre 24 à 48 heures : en attendant,
-              découvre la ruche avec ton parcours ci-dessous.
+              <button
+                type="button"
+                aria-label="Plus d'informations sur l'envoi de ta question"
+                aria-describedby="envoi-infobulle"
+                className="peer ml-2 inline-flex h-6 w-6 cursor-help items-center justify-center rounded-full border-2 border-zinc-950 bg-[#ffd60a] align-middle text-sm font-extrabold leading-none text-zinc-950 focus:outline-none focus:ring-4 focus:ring-[#ffd60a]/60"
+              >
+                ?
+              </button>
+              <span
+                id="envoi-infobulle"
+                role="tooltip"
+                className="absolute inset-x-0 top-full z-20 mt-2 hidden flex-col gap-2 rounded-xl border-[3px] border-zinc-950 bg-white p-3 text-left text-sm font-semibold leading-snug text-zinc-700 shadow-[4px_4px_0_#09090b] peer-hover:flex peer-focus:flex"
+              >
+                <span>
+                  Ta question s&apos;ouvre dans Claude, dans un nouvel onglet, et Bobbee te répond
+                  là-bas. Si Claude affiche un avertissement, c&apos;est normal : continue.
+                </span>
+                <span>
+                  Pas encore d&apos;accès à Claude ? Ça peut prendre 24 à 48 heures : en attendant,
+                  découvre la ruche avec ton parcours ci-dessous.
+                </span>
+              </span>
             </p>
           </div>
         </div>
